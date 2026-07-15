@@ -15,8 +15,8 @@ Programming Languages:
   <img src="https://img.shields.io/badge/CSS3-E9ECCF?style=for-the-badge&logo=css3&logoColor=white"/>
   <img src="https://img.shields.io/badge/JavaScript-F1F0C8?style=for-the-badge&logo=javascript&logoColor=black"/>
   <img src="https://img.shields.io/badge/React-ECE9BE?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Python-C3C7A6?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-D7C59F?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-D7C59F?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C++-C3C7A6?style=for-the-badge&logo=cplusplus&logoColor=white"/>
 </p>
 
 Currently Learning:
