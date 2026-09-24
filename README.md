@@ -19,12 +19,4 @@ Programming Languages:
   <img src="https://img.shields.io/badge/C++-7B93A8?style=for-the-badge&logo=cplusplus&logoColor=white"/>
 </p>
 
-Currently Learning:
-
-<p>
-  <img src="https://img.shields.io/badge/Java-D4C4A0?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-A8B89C?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-7B93A8?style=for-the-badge&logo=numpy&logoColor=white"/>
-</p>
-
 ---
