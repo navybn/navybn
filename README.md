@@ -16,7 +16,7 @@ Programming Languages:
   <img src="https://img.shields.io/badge/JavaScript-C9C2B4?style=for-the-badge&logo=javascript&logoColor=black"/>
   <img src="https://img.shields.io/badge/React-A8B89C?style=for-the-badge&logo=react&logoColor=61DAFB"/>
   <img src="https://img.shields.io/badge/Python-8B9474?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-7B93A8?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Java-7B93A8?style=for-the-badge&logo=cplusplus&logoColor=white"/>
 </p>
 
 ---
